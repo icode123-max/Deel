@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "kali_client",
+  "version": "${version}",
+  "name": "KALI CLIENT",
+  "description": "A client-side PvP information, HUD, visual customization and exploration utility mod.",
+  "authors": ["KALI"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.kali.client.KaliClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
